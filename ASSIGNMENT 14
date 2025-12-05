@@ -1,0 +1,148 @@
+1.Select any of the country from "Country selection" dropdown ( https://practice.expandtesting.com/dropdown) and print the result in console.
+package selepractise;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.Select;
+public class Dropdown {
+
+public static void main(String[] args) {               
+		// TODO Auto-generated method stub
+		String url="https://practice.expandtesting.com/dropdown";
+		String id= "dropdown";
+        WebDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.get(url);
+		WebElement dropdown =driver.findElement(By.id(id));
+		Select options = new Select (dropdown);
+		options.selectByIndex(2);
+		WebElement selection =options.getFirstSelectedOption();
+		System.out.println(selection.getText());
+}
+}
+
+
+package selepractise;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.Select;
+
+public class Dropdown {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String url="https://practice.expandtesting.com/dropdown";
+		String id= "elementsPerPageSelect";
+        WebDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.get(url);
+		WebElement dropdown =driver.findElement(By.id(id));
+		Select options = new Select (dropdown);
+		options.selectByIndex(2);
+		WebElement selection =options.getFirstSelectedOption();
+		System.out.println(selection.getText());
+}
+}
+
+
+package selepractise;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.Select;
+
+public class Dropdown {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String url="https://practice.expandtesting.com/dropdown";
+		String id= "elementsPerPageSelect";
+        WebDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.get(url);
+		WebElement dropdown =driver.findElement(By.id(id));
+		Select options = new Select (dropdown);
+		options.selectByIndex(1);
+		WebElement selection =options.getFirstSelectedOption();
+		System.out.println(selection.getText());
+}
+}
+
+
+package selepractise;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.Select;
+
+public class Dropdown {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String url="https://practice.expandtesting.com/dropdown";
+		String id= "country";
+        WebDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.get(url);
+		WebElement dropdown =driver.findElement(By.id(id));
+		Select options = new Select (dropdown);
+		options.selectByValue("IN");
+		WebElement selection =options.getFirstSelectedOption();
+		System.out.println(selection.getText());
+}
+}
+
+2. Switch to the Alert and print the text inside that Alert (https://demo.automationtesting.in/Alerts.html).
+package selepractise;
+
+import org.openqa.selenium.Alert;
+import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Alertless {
+public static void main(String[] args) {
+String url="https://demo.automationtesting.in/Alerts.html";
+		String id = "OKTap";
+		WebDriver driver = new ChromeDriver();
+		driver.get(url);
+		Thread.sleep(2000);
+		driver.manage().window().maximize();
+		WebElement button = driver.findElement(By.id(id));
+		JavascriptExecutor js =(JavascriptExecutor) driver;
+		js.executeScript("window.scrollBy(0,300)");
+		button.click();
+		Alert alertPopup =driver.switchTo().alert();
+		String message = alertPopup.getText();
+		System.out.println(message);
+		alertPopup.accept();
+}
+}
+
+
+
+
+
+
+
+
+
+
+		
+		
+
